@@ -1,0 +1,112 @@
+{
+  "name": "gaurbage",
+  "type": "dark",
+  "semanticHighlighting": true,
+
+  "colors": {
+    "editor.background": "#1A1B26",
+    "editor.foreground": "#C0CAF5",
+
+    "activityBar.background": "#16161E",
+    "sideBar.background": "#16161E",
+
+    "editor.lineHighlightBackground": "#1F2335",
+
+    "editor.selectionBackground": "#33467C",
+
+    "editorCursor.foreground": "#7AA2F7",
+
+    "editorLineNumber.foreground": "#3B4261",
+    "editorLineNumber.activeForeground": "#7AA2F7",
+
+    "editorIndentGuide.background": "#292E42",
+
+    "editorBracketHighlight.foreground1": "#7AA2F7",
+    "editorBracketHighlight.foreground2": "#9ECE6A",
+    "editorBracketHighlight.foreground3": "#BB9AF7",
+
+    "editorWhitespace.foreground": "#292E42"
+  },
+
+  "tokenColors": [
+    {
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#565F89",
+        "fontStyle": "italic"
+      }
+    },
+
+    {
+      "scope": [
+        "keyword",
+        "storage",
+        "storage.type"
+      ],
+      "settings": {
+        "foreground": "#7AA2F7"
+      }
+    },
+
+    {
+      "scope": [
+        "string"
+      ],
+      "settings": {
+        "foreground": "#9ECE6A"
+      }
+    },
+
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function"
+      ],
+      "settings": {
+        "foreground": "#7DCFFF"
+      }
+    },
+
+    {
+      "scope": [
+        "entity.name.type",
+        "support.class",
+        "support.type"
+      ],
+      "settings": {
+        "foreground": "#BB9AF7"
+      }
+    },
+
+    {
+      "scope": [
+        "variable",
+        "meta.definition.variable"
+      ],
+      "settings": {
+        "foreground": "#C0CAF5"
+      }
+    },
+
+    {
+      "scope": [
+        "constant.numeric"
+      ],
+      "settings": {
+        "foreground": "#FF9E64"
+      }
+    }
+  ],
+
+  "semanticTokenColors": {
+    "parameter": "#C0CAF5",
+    "property": "#73DACA",
+    "variable.readonly": "#E0AF68",
+    "function": "#7DCFFF",
+    "method": "#7DCFFF",
+    "class": "#BB9AF7"
+  }
+}

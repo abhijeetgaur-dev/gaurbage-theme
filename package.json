@@ -1,0 +1,34 @@
+{
+  "name": "gaurbage-theme",
+  "displayName": "gaurbage-theme",
+  "publisher": "Abhijeet Gaur",
+  "description": "A Tokyo Night inspired theme built for competitive programmers and late-night coding.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.118.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "gaurbage-theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/gaurbage-theme-color-theme.json"
+      }
+    ],
+    "configurationDefaults": {
+      "editor.fontFamily": "Menlo, Monaco, Consolas, monospace",
+      "editor.fontSize": 14,
+      "editor.lineHeight": 22,
+      "editor.fontWeight": "500",
+      "editor.letterSpacing": 0.2,
+      "editor.fontLigatures": false,
+      "editor.minimap.enabled": false,
+      "editor.scrollBeyondLastLine": false,
+      "editor.smoothScrolling": false,
+      "breadcrumbs.enabled": false
+    }
+  }
+}
