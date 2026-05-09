@@ -1,15 +1,19 @@
 {
   "name": "gaurbage-theme",
   "displayName": "gaurbage-theme",
-  "publisher": "Abhijeet Gaur",
+  "publisher": "abhijeetgaur",
   "description": "A Tokyo Night inspired theme built for competitive programmers and late-night coding.",
   "version": "0.0.1",
   "engines": {
-    "vscode": "^1.118.0"
+    "vscode": "^1.100.0"
   },
   "categories": [
     "Themes"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abhijeetgaur-dev/gaurbage-theme.git"
+  },
   "contributes": {
     "themes": [
       {
